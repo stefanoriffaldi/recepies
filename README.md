@@ -70,11 +70,9 @@ ricettario/
 ├── index.html                    # Sito principale
 ├── README.md                     # Questo file
 ├── _config.yml                   # Configurazione GitHub Pages
-├── _templates/
-│   ├── template-ricetta.md       # Template markdown per le ricette
-│   └── template-ricetta.html     # Template HTML da copiare nel sito
-└── _manuali/
-    └── *.pdf                     # Manuali elettrodomestici
+└── _templates/
+    ├── template-ricetta.md       # Template markdown per le ricette
+    └── template-ricetta.html     # Template HTML da copiare nel sito
 ```
 
 ---

@@ -21,7 +21,6 @@ baseurl: ""
 exclude:
   - README.md
   - _templates/
-  - _manuali/
   - "*.md"
   - .gitignore
   - .cursorignore

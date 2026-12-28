@@ -89,9 +89,5 @@ Breve descrizione della ricetta e del risultato finale.
 
 ## Manuali Elettrodomestici
 
-Consultare i manuali nella cartella `_manuali/`:
-- Microonde Samsung: `MG23K3515CS_ET_DE68-04421C-01_IT.pdf`
-- Friggitrice Severin: `Severin-FR2445-Friggitrice.pdf`
-- Forno Beko: `Beko-BIE22101X-Forno.pdf`
-- Lavastoviglie Beko: `Beko-DIN35321-Lavastoviglie.pdf`
+I collegamenti ai manuali sono nella sezione "Manuali Elettrodomestici" del sito (`index.html`).
 
